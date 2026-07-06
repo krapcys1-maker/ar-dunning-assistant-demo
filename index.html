@@ -11,7 +11,12 @@
     <section class="hero">
       <p class="kicker">CREDIT CONTROL DEMO</p>
       <h1>AR Dunning & Cash Collection Assistant</h1>
-      <p>Synthetic receivables demo: classify overdue invoices, prioritize risk and draft a reviewable follow-up.</p>
+      <p>Synthetic receivables tool: parse CSV, classify overdue invoices, prioritize risk and draft a reviewable follow-up.</p>
+      <textarea id="csvInput" class="tool-input" aria-label="Receivables CSV input">customer,invoice,amount,days
+Northwind Demo,AR-1001,4250,12
+Atlas Sample Ltd,AR-1002,9800,37
+Blue River Test,AR-1003,1120,5
+Nova Retail Demo,AR-1004,6430,24</textarea>
       <button id="runBtn">Run demo</button>
     </section>
 
@@ -19,14 +24,14 @@
       <div class="csv" data-step="1">receivables_sample.csv <span>synthetic data</span></div>
       <div class="queue" id="queue" data-step="2"></div>
       <div class="summary" data-step="3">
-        <div><span>Total overdue</span><strong>€21,600</strong></div>
-        <div><span>Highest risk</span><strong>Atlas Sample Ltd</strong></div>
-        <div><span>Next action</span><strong>Escalation email</strong></div>
+        <div><span>Total overdue</span><strong id="totalOverdue">€21,600</strong></div>
+        <div><span>Highest risk</span><strong id="highestRisk">Atlas Sample Ltd</strong></div>
+        <div><span>Next action</span><strong id="nextAction">Escalation email</strong></div>
       </div>
       <div class="draft" data-step="4">
         <span>DRAFT / NOT SENT</span>
-        <strong>Subject: Payment follow-up for invoice AR-1002</strong>
-        <p>Hello, this is a polite follow-up regarding invoice AR-1002. Please review the outstanding balance and confirm the expected payment date.</p>
+        <strong id="draftSubject">Subject: Payment follow-up for invoice AR-1002</strong>
+        <p id="draftBody">Hello, this is a polite follow-up regarding invoice AR-1002. Please review the outstanding balance and confirm the expected payment date.</p>
       </div>
     </section>
   </main>

@@ -1,9 +1,9 @@
 # AR Dunning Assistant Demo
 
-Static portfolio demo showing a credit-control automation pattern:
+Static browser tool showing a credit-control automation pattern:
 
 ```text
-synthetic receivables CSV -> risk queue -> dunning stage -> reviewable email draft
+editable synthetic receivables CSV -> risk queue -> dunning stage -> reviewable email draft
 ```
 
 ## Safety
@@ -27,6 +27,7 @@ https://krapcys1-maker.github.io/ar-dunning-assistant-demo/
 ## What it demonstrates
 
 - overdue invoice prioritization,
+- editable CSV parsing,
 - business rules for dunning stages,
 - risk-based queue sorting,
 - AI-assisted communication draft pattern,
