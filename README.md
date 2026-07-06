@@ -28,7 +28,26 @@ https://krapcys1-maker.github.io/ar-dunning-assistant-demo/
 
 - overdue invoice prioritization,
 - editable CSV parsing,
+- invalid CSV validation,
+- queue export as CSV,
+- cash-at-risk summary,
 - business rules for dunning stages,
 - risk-based queue sorting,
 - AI-assisted communication draft pattern,
 - human-in-the-loop review.
+
+## Limitations
+
+- Uses synthetic receivables data only.
+- Runs entirely in the browser with vanilla HTML, CSS and JavaScript.
+- Does not send emails, connect to ERP systems or call a collections API.
+- Risk scoring is deterministic demo logic, not a production credit-risk model.
+- CSV parsing expects a simple `customer,invoice,amount,days` shape.
+
+## Future improvements
+
+- Add CSV upload for larger synthetic AR queues.
+- Add payment promise dates and customer-level collection history.
+- Export a full dunning pack with queue, recommended action and draft message.
+- Add configurable dunning thresholds for different markets or customer segments.
+- Build a backend version that can validate larger files and produce audit logs.
