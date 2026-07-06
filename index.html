@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AR Dunning Assistant Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="kicker">CREDIT CONTROL DEMO</p>
+      <h1>AR Dunning & Cash Collection Assistant</h1>
+      <p>Synthetic receivables demo: classify overdue invoices, prioritize risk and draft a reviewable follow-up.</p>
+      <button id="runBtn">Run demo</button>
+    </section>
+
+    <section class="machine" id="machine">
+      <div class="csv" data-step="1">receivables_sample.csv <span>synthetic data</span></div>
+      <div class="queue" id="queue" data-step="2"></div>
+      <div class="summary" data-step="3">
+        <div><span>Total overdue</span><strong>€21,600</strong></div>
+        <div><span>Highest risk</span><strong>Atlas Sample Ltd</strong></div>
+        <div><span>Next action</span><strong>Escalation email</strong></div>
+      </div>
+      <div class="draft" data-step="4">
+        <span>DRAFT / NOT SENT</span>
+        <strong>Subject: Payment follow-up for invoice AR-1002</strong>
+        <p>Hello, this is a polite follow-up regarding invoice AR-1002. Please review the outstanding balance and confirm the expected payment date.</p>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
